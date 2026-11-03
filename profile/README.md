@@ -5,7 +5,6 @@
 **Research on LLM architectures, agents, and AI for science.**
 
 [![Website](https://img.shields.io/badge/Website-speedai.com-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://speedai.com)
-[![arXiv](https://img.shields.io/badge/arXiv-2610.41994-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.41994)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-SpeedAI--Lab-ffd21e?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/SpeedAI-Lab)
 [![Contact](https://img.shields.io/badge/Contact-yifei%40speedai.com-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](mailto:yifei@speedai.com)
 
@@ -70,16 +69,6 @@ Applying the above to how research itself gets done, and to the scientific model
 | **[DAMI](https://github.com/SpeedAI-Lab/DAMI)** | Dual-Axis Memory Initialization for Enhanced Long-Context Retrieval in Gated Linear Attention. One training entry point covering 15 combinations of GDN / KDA / GDN2 / Mamba-2 / RWKV-7 × Random / PoST / DAMI. | [Paper](https://arxiv.org/abs/2610.41994) · [Project page](https://speedai.com/research/dami) · [Checkpoints](https://huggingface.co/SpeedAI-Lab/DAMI) |
 
 <!-- TODO(填写): 有新论文/开源项目时，按上面一行格式继续追加 -->
-
----
-
-## Publications
-
-**DAMI: Dual-Axis Memory Initialization for Enhanced Long-Context Retrieval in Gated Linear Attention**
-Zhangchi Feng · Harry Jiang · Yangyifei Luo · Ray Zhang · Richong Zhang
-[arXiv:2610.41994](https://arxiv.org/abs/2610.41994) · [Code](https://github.com/SpeedAI-Lab/DAMI) · [Project page](https://speedai.com/research/dami)
-
-<!-- TODO(填写): 继续按“标题 / 作者 / 链接”三行格式追加论文 -->
 
 ---
 
