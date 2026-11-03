@@ -20,7 +20,7 @@ that helps researchers search, read, write, and reason over scientific literatur
 Our research is organized around three directions: the **architectures** that make large language
 models cheaper and more capable, the **agents** built on top of them, and the **scientific
 workflows** they can automate. We prefer work that ships — open code, released checkpoints, and
-reproducible evaluation setups.
+reproducible evaluation setups — so each direction below is paired with what we have released.
 
 <!-- TODO(填写): 一句话补充团队背景，例如成立时间 / 依托单位 / 所在地 -->
 
@@ -64,6 +64,8 @@ Applying the above to how research itself gets done, and to the scientific model
 
 ## Featured Repositories
 
+What is ready to use today comes mainly from the architecture line:
+
 | Repository | What it is | Links |
 | --- | --- | --- |
 | **[DAMI](https://github.com/SpeedAI-Lab/DAMI)** | Dual-Axis Memory Initialization for Enhanced Long-Context Retrieval in Gated Linear Attention. One training entry point covering 15 combinations of GDN / KDA / GDN2 / Mamba-2 / RWKV-7 × Random / PoST / DAMI. | [Paper](https://arxiv.org/abs/2610.41994) · [Project page](https://speedai.com/research/dami) · [Checkpoints](https://huggingface.co/SpeedAI-Lab/DAMI) |
@@ -72,19 +74,13 @@ Applying the above to how research itself gets done, and to the scientific model
 
 ---
 
-## People
-
-<!-- TODO(填写): 团队成员，建议使用 GitHub 用户名，例如
-- [@username](https://github.com/username) — 研究方向
--->
-
----
-
 ## Contact
+
+For collaborations, research internships, or questions about the code, write to us — we are always
+glad to talk with people working on the same problems.
 
 - Website: [speedai.com](https://speedai.com)
 - Email: [yifei@speedai.com](mailto:yifei@speedai.com)
-- Collaboration: we welcome academic collaborations and research internships.
 
 ---
 
