@@ -4,12 +4,10 @@
 
 **Research on LLM architectures, agents, and AI for science.**
 
-大模型架构 · Agent · AI4Science
-
 [![Website](https://img.shields.io/badge/Website-speedai.com-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://speedai.com)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.41994-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.41994)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-SpeedAI--Lab-ffd21e?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/SpeedAI-Lab)
-[![Contact](https://img.shields.io/badge/Contact-Get%20in%20touch-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](#contact)
+[![Contact](https://img.shields.io/badge/Contact-yifei%40speedai.com-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](mailto:yifei@speedai.com)
 
 </div>
 
@@ -51,8 +49,14 @@ Turning models into systems that can carry out multi-step work rather than answe
 
 ### 3. AI4Science
 
-Applying the above to how research itself gets done.
+Applying the above to how research itself gets done, and to the scientific models that do the work.
 
+- **Scientific models** — domain foundation models trained on scientific data: molecular structures,
+  materials, biological sequences, and experimental measurements. We study pretraining objectives,
+  data curation and representation, scaling behavior, and evaluation against domain-specific tasks
+  rather than generic benchmarks.
+- **Scientific reasoning** — how models acquire and use domain knowledge, and where they still fail
+  on quantitative, mechanistic, and experimental reasoning.
 - Literature understanding, synthesis, and writing assistance.
 - Agentic research tooling for search, reading, and data analysis.
 - Benchmarks that measure usefulness to researchers instead of benchmark-only scores.
@@ -90,7 +94,7 @@ Zhangchi Feng · Harry Jiang · Yangyifei Luo · Ray Zhang · Richong Zhang
 ## Contact
 
 - Website: [speedai.com](https://speedai.com)
-- Email: <!-- TODO(填写): 对外联系邮箱，例如 research@speedai.com -->
+- Email: [yifei@speedai.com](mailto:yifei@speedai.com)
 - Collaboration: we welcome academic collaborations and research internships.
 
 ---
