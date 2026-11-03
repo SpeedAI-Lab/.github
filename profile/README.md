@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/Website-speedai.com-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://speedai.com)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-SpeedAI--Lab-ffd21e?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/SpeedAI-Lab)
-[![Contact](https://img.shields.io/badge/Contact-yifei%40speedai.com-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](mailto:yifei@speedai.com)
+[![Contact](https://img.shields.io/badge/Contact-team%40speedai.com-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](mailto:team@speedai.com)
 
 </div>
 
@@ -80,7 +80,7 @@ For collaborations, research internships, or questions about the code, write to 
 glad to talk with people working on the same problems.
 
 - Website: [speedai.com](https://speedai.com)
-- Email: [yifei@speedai.com](mailto:yifei@speedai.com)
+- Email: [team@speedai.com](mailto:team@speedai.com)
 
 ---
 
