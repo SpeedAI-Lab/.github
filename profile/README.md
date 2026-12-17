@@ -58,16 +58,18 @@ Applying the above to how research itself gets done, and to the scientific model
   on quantitative, mechanistic, and experimental reasoning.
 - Literature understanding, synthesis, and writing assistance.
 - Agentic research tooling for search, reading, and data analysis.
-- Benchmarks that measure usefulness to researchers instead of benchmark-only scores.
+- Benchmarks that measure usefulness to researchers instead of benchmark-only scores, including
+  [Codar-Bio-Bench](https://github.com/SpeedAI-Lab/Codar-Bio-Bench).
 
 ---
 
 ## Featured Repositories
 
-What is ready to use today comes mainly from the architecture line:
+Selected releases across architectures and agents:
 
 | Repository | What it is | Links |
 | --- | --- | --- |
+| **[Codar-Bio-Bench](https://github.com/SpeedAI-Lab/Codar-Bio-Bench)** | Evidence-grounded benchmark for autonomous agents on 20 open-ended bioinformatics studies, with 347 research criteria, 62 figure units, and four complementary evaluation signals. | [Paper](https://arxiv.org/html/2612.25928v1) · [Project page](https://speedai.com/research/codar-bio-bench) · [ModelScope](https://www.modelscope.cn/datasets/SpeedAI-Lab/Codar-Bio-Bench) · [Hugging Face](https://huggingface.co/SpeedAI-Lab/Codar-Bio-Bench) |
 | **[DAMI](https://github.com/SpeedAI-Lab/DAMI)** | Dual-Axis Memory Initialization for Enhanced Long-Context Retrieval in Gated Linear Attention. One training entry point covering 15 combinations of GDN / KDA / GDN2 / Mamba-2 / RWKV-7 × Random / PoST / DAMI. | [Paper](https://arxiv.org/abs/2610.41994) · [Project page](https://speedai.com/research/dami) · [Checkpoints](https://huggingface.co/SpeedAI-Lab/DAMI) |
 
 <!-- TODO(填写): 有新论文/开源项目时，按上面一行格式继续追加 -->
