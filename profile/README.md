@@ -5,7 +5,9 @@
 **Research on LLM architectures, agents, and AI for science.**
 
 [![Website](https://img.shields.io/badge/Website-speedai.com-1f6feb?style=flat-square&logo=googlechrome&logoColor=white)](https://speedai.com)
+[![GitHub](https://img.shields.io/badge/GitHub-SpeedAI--Lab-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SpeedAI-Lab)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-SpeedAI--Lab-ffd21e?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/SpeedAI-Lab)
+[![ModelScope](https://img.shields.io/badge/ModelScope-SpeedAI--Lab-6d28d9?style=flat-square&logo=modelscope&logoColor=white)](https://www.modelscope.cn/organization/SpeedAI-Lab)
 [![Contact](https://img.shields.io/badge/Contact-team%40speedai.com-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](mailto:team@speedai.com)
 
 </div>
